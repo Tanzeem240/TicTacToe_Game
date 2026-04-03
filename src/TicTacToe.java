@@ -1,8 +1,4 @@
 //--------TicTacToe.java------------
-// Tanzeem Shaikh-101585484
-// Daviti Sidana-101540372
-// Isha-1010588052
-// Bravo Hannah-101127115
 public class TicTacToe {
 
     static char[][] board = new char[3][3];
